@@ -1,0 +1,115 @@
+{
+ "style": "nomad",
+ "source_obj": "ONE-OM6-Nomad-20261119.obj",
+ "lip_depth_mm": 0.8,
+ "cad_front_opening_mm": [
+  52.14,
+  39.35
+ ],
+ "cad_rear_pocket_mm": [
+  54.23,
+  41.48
+ ],
+ "outer": {
+  "A": 52.53,
+  "B": 39.75,
+  "circumference": 153.72,
+  "DBL": 18.83,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "inner": {
+  "A": 54.63,
+  "B": 41.87,
+  "circumference": 160.32,
+  "DBL": 16.73,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "clipin_standard": {
+  "preset": "standard",
+  "bridge_mode": "bottom",
+  "lip_depth": 0.8,
+  "rim_width": 2.7,
+  "rim_depth": 5.3,
+  "groove_depth": 0.9,
+  "groove_center_behind_glued_lens": 3.0,
+  "fit_per_side": 0.1,
+  "groove_bottom_A": 50.82,
+  "groove_bottom_B": 38.07,
+  "groove_circumference": 148.34,
+  "volume_mm3": 4773.0,
+  "corner": {
+   "wall_u": -26.56,
+   "hinge_top_v": 20.92,
+   "outside_free_mm2": 0.27,
+   "clipped": false
+  },
+  "files_ok": {
+   "stl": true,
+   "3mf": true
+  },
+  "fit_check": {
+   "frame_max_penetration": 0.1,
+   "other_parts_max_penetration": -0.25,
+   "arm_clearance": 0.25,
+   "ok": true
+  }
+ },
+ "clipin_slim": {
+  "preset": "slim",
+  "bridge_mode": "bottom",
+  "lip_depth": 0.8,
+  "rim_width": 2.1,
+  "rim_depth": 3.6,
+  "groove_depth": 0.65,
+  "groove_center_behind_glued_lens": 2.0,
+  "fit_per_side": 0.1,
+  "groove_bottom_A": 51.52,
+  "groove_bottom_B": 38.77,
+  "groove_circumference": 150.54,
+  "volume_mm3": 2671.6,
+  "corner": {
+   "wall_u": -26.56,
+   "hinge_top_v": 20.92,
+   "outside_free_mm2": 0.27,
+   "clipped": false
+  },
+  "files_ok": {
+   "stl": true,
+   "3mf": true
+  },
+  "fit_check": {
+   "frame_max_penetration": 0.1,
+   "other_parts_max_penetration": -0.25,
+   "arm_clearance": 0.25,
+   "ok": true
+  }
+ }
+}

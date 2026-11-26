@@ -1,0 +1,18 @@
+{
+ "preset": "slim",
+ "flat": true,
+ "bend_per_side_deg": 2.47,
+ "bridge_mode": "bottom",
+ "lip_depth": 0.8,
+ "rim_width": 2.1,
+ "rim_depth": 3.6,
+ "groove_bottom_A": 51.52,
+ "groove_bottom_B": 38.77,
+ "groove_circumference": 150.54,
+ "print_height": 3.55,
+ "volume_mm3": 2666.5,
+ "files_ok": {
+  "stl": true,
+  "3mf": true
+ }
+}

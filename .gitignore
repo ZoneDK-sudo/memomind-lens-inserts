@@ -1,0 +1,5 @@
+cache/
+dist/
+*.obj
+__pycache__/
+*.pkl

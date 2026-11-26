@@ -1,0 +1,21 @@
+{
+ "A": 52.75,
+ "B": 33.68,
+ "circumference": 146.69,
+ "DBL": 15.83,
+ "offset_per_side": 0.2,
+ "files_ok": {
+  "trace_frame": {
+   "stl": true,
+   "3mf": true
+  },
+  "mock_lenses": {
+   "stl": true,
+   "3mf": true
+  },
+  "fit_test_coupons": {
+   "stl": true,
+   "3mf": true
+  }
+ }
+}

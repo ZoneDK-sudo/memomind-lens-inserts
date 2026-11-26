@@ -1,0 +1,80 @@
+{
+ "style": "archive",
+ "source_obj": "ONE-OY4-Archive-20261119.obj",
+ "lip_depth_mm": 1.08,
+ "cad_front_opening_mm": [
+  47.83,
+  41.45
+ ],
+ "cad_rear_pocket_mm": [
+  50.1,
+  43.87
+ ],
+ "outer": {
+  "A": 48.22,
+  "B": 41.84,
+  "circumference": 143.83,
+  "DBL": 23.86,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "inner": {
+  "A": 50.5,
+  "B": 44.26,
+  "circumference": 151.21,
+  "DBL": 21.72,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "clipin_fit_check": {
+  "frame_max_penetration": 0.097,
+  "other_parts_max_penetration": -0.248,
+  "arm_clearance": 0.248,
+  "ok": true
+ },
+ "clipin_flat_slim": {
+  "preset": "slim",
+  "flat": true,
+  "bend_per_side_deg": 2.59,
+  "bridge_mode": "top",
+  "wire_grooves_on": "eye_side",
+  "lip_depth": 1.08,
+  "rim_width": 2.1,
+  "rim_depth": 3.6,
+  "groove_bottom_A": 47.39,
+  "groove_bottom_B": 41.16,
+  "groove_circumference": 141.44,
+  "print_height": 3.55,
+  "volume_mm3": 2610.0,
+  "files_ok": {
+   "stl": true,
+   "3mf": true
+  }
+ }
+}

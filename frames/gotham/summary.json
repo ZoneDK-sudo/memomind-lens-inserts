@@ -1,0 +1,115 @@
+{
+ "style": "gotham",
+ "source_obj": "ONE-OF2-Gotham-20261119.obj",
+ "lip_depth_mm": 0.81,
+ "cad_front_opening_mm": [
+  52.37,
+  33.28
+ ],
+ "cad_rear_pocket_mm": [
+  54.41,
+  35.23
+ ],
+ "outer": {
+  "A": 52.75,
+  "B": 33.68,
+  "circumference": 146.69,
+  "DBL": 15.83,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "inner": {
+  "A": 54.8,
+  "B": 35.63,
+  "circumference": 152.94,
+  "DBL": 13.86,
+  "offset_per_side": 0.2,
+  "files_ok": {
+   "trace_frame": {
+    "stl": true,
+    "3mf": true
+   },
+   "mock_lenses": {
+    "stl": true,
+    "3mf": true
+   },
+   "fit_test_coupons": {
+    "stl": true,
+    "3mf": true
+   }
+  }
+ },
+ "clipin_standard": {
+  "preset": "standard",
+  "bridge_mode": "bottom",
+  "lip_depth": 0.81,
+  "rim_width": 2.7,
+  "rim_depth": 5.3,
+  "groove_depth": 0.9,
+  "groove_center_behind_glued_lens": 3.0,
+  "fit_per_side": 0.1,
+  "groove_bottom_A": 50.95,
+  "groove_bottom_B": 31.83,
+  "groove_circumference": 140.78,
+  "volume_mm3": 4499.1,
+  "corner": {
+   "wall_u": -27.38,
+   "hinge_top_v": 18.36,
+   "outside_free_mm2": 0.2,
+   "clipped": false
+  },
+  "files_ok": {
+   "stl": true,
+   "3mf": true
+  },
+  "fit_check": {
+   "frame_max_penetration": 0.099,
+   "other_parts_max_penetration": -0.187,
+   "arm_clearance": 0.187,
+   "ok": true
+  }
+ },
+ "clipin_slim": {
+  "preset": "slim",
+  "bridge_mode": "bottom",
+  "lip_depth": 0.81,
+  "rim_width": 2.1,
+  "rim_depth": 3.6,
+  "groove_depth": 0.65,
+  "groove_center_behind_glued_lens": 2.0,
+  "fit_per_side": 0.1,
+  "groove_bottom_A": 51.69,
+  "groove_bottom_B": 32.53,
+  "groove_circumference": 143.09,
+  "volume_mm3": 2515.7,
+  "corner": {
+   "wall_u": -27.38,
+   "hinge_top_v": 18.36,
+   "outside_free_mm2": 0.2,
+   "clipped": false
+  },
+  "files_ok": {
+   "stl": true,
+   "3mf": true
+  },
+  "fit_check": {
+   "frame_max_penetration": 0.099,
+   "other_parts_max_penetration": -0.184,
+   "arm_clearance": 0.184,
+   "ok": true
+  }
+ }
+}
