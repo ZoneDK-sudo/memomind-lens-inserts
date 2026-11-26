@@ -4,6 +4,12 @@
 (the factory lenses are glued in). Everything is generated from the factory CAD exports, so the shapes follow the
 real frames exactly.
 
+> [!WARNING]
+> **Not everything here has been tested.** Only the Gotham and Nomad flat clip-ins and the Gotham outer-lens size have
+> been printed and checked on real glasses. Every other file (all of Archive, all inner lenses, and the outer lenses
+> for Nomad) is generated from the CAD but has **not** been tried on a real frame. Print the fit-test coupons or the
+> clip-in before you order lenses, and use these files at your own risk. See [Status](#status).
+
 Ways to add lenses, for all three frame styles (**Gotham**, **Archive**, **Nomad**):
 
 | folder | what it is | lens edge |
@@ -29,8 +35,18 @@ Per-style details: [`frames/gotham`](frames/gotham/README.md) · [`frames/archiv
 How to talk to the optician: [`docs/lab_instructions.md`](docs/lab_instructions.md) · How the files are made: [`docs/how_it_works.md`](docs/how_it_works.md)
 Start with `frames/<style>/00_START_HERE_<Style>.pdf`. Each lens folder holds the part to print **and** its order sheet (PDF + DXF) for a lens maker.
 Every file name ends with its frame style (`_Gotham`, `_Archive`, `_Nomad`), e.g. `CLIPIN_SLIM_FLAT_inner_frame_Archive.3mf`.
+Each frame folder also has `ORIGINAL_glasses_<Style>.zip`: the original factory OBJ model of the whole glasses (lenses
+included) that everything here was generated from. It's zipped because the OBJs are ~85–105 MB, too big for GitHub.
 
 ## Status
+What has actually been tried on real glasses, and what hasn't:
+
+| style | clip-in (`clipin_flat/`) | outer lens (`outer/`) | inner lens (`inner/`) |
+|---|---|---|---|
+| Gotham | ✅ tested, works very well | ✅ size confirmed (+0.20 mm/side) with coupons | ❌ not tested |
+| Nomad | ✅ printed, fits well | ❌ not tested | ❌ not tested |
+| Archive | ❌ not tested | ❌ not tested | ❌ not tested |
+
 - **Gotham**: slim flat clip-in tested and works very well; outer lens +0.20 mm/side confirmed with fit-test coupons.
 - **Nomad**: slim flat clip-in printed and fits well.
 - **Archive**: **not tested yet** – built and collision-checked the same way. Its clip-in uses a different bridge (brow bar over the nose-pad crossbar, slits open at the bottom).
@@ -45,4 +61,4 @@ PETG, 0.1–0.12 mm layers, 4+ walls, 100 % infill. Flat clip-ins, trace frames 
 pip install -r requirements.txt
 python src/run_all.py gotham=ONE-OF2-Gotham-20261119.obj archive=ONE-OY4-Archive-20261119.obj nomad=ONE-OM6-Nomad-20261119.obj
 ```
-The factory OBJ files (~100 MB each) are not stored in the repo. `dist/` gets a copy of each with the glued lenses removed.
+Unzip `frames/<style>/ORIGINAL_glasses_<Style>.zip` first to get the factory OBJ files. `dist/` gets a copy of each with the glued lenses removed.

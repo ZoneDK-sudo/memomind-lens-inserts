@@ -1,6 +1,9 @@
 # MemoMind One – Nomad
 
-Status: **Tested** – slim flat clip-in printed and fits well.
+Status: **Partly tested** – slim flat clip-in printed and fits well.
+**The outer and inner lens files have not been tested** – print the coupons first and use at your own risk.
+
+Original factory model of the glasses: `ORIGINAL_glasses_Nomad.zip` (unzips to `ONE-OM6-Nomad-20261119.obj`, ~103 MB).
 
 Start with **`00_START_HERE_Nomad.pdf`**. Each lens type has its own folder with everything for it: the part to print **and** the order sheet to send to a lens maker. Every file name ends in `_Nomad`.
 All sizes in mm, per eye.

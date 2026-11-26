@@ -1,6 +1,9 @@
 # MemoMind One – Archive
 
 Status: **Not tested yet** – built the same way and collision-checked against the CAD. Print the clip-in / coupons first.
+**None of the Archive files have been tried on real glasses yet** – use at your own risk.
+
+Original factory model of the glasses: `ORIGINAL_glasses_Archive.zip` (unzips to `ONE-OY4-Archive-20261119.obj`, ~85 MB).
 
 Start with **`00_START_HERE_Archive.pdf`**. Each lens type has its own folder with everything for it: the part to print **and** the order sheet to send to a lens maker. Every file name ends in `_Archive`.
 All sizes in mm, per eye.

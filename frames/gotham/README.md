@@ -1,6 +1,9 @@
 # MemoMind One – Gotham
 
-Status: **Tested** – slim flat clip-in works very well; outer +0.2 confirmed.
+Status: **Partly tested** – slim flat clip-in works very well; outer lens size (+0.2) confirmed with coupons.
+**The inner lens files have not been tested** – print the coupons first and use at your own risk.
+
+Original factory model of the glasses: `ORIGINAL_glasses_Gotham.zip` (unzips to `ONE-OF2-Gotham-20261119.obj`, ~104 MB).
 
 Start with **`00_START_HERE_Gotham.pdf`**. Each lens type has its own folder with everything for it: the part to print **and** the order sheet to send to a lens maker. Every file name ends in `_Gotham`.
 All sizes in mm, per eye.
